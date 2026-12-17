@@ -7,6 +7,9 @@ import questionary as qu
 import RNS
 from custom_shell import Shell
 
+RNS.loglevel = RNS.LOG_VERBOSE
+
+
 APP_NAME = "lma"
 WHO = qu.text("name").unsafe_ask()
 
