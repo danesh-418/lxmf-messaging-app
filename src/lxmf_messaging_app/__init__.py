@@ -7,13 +7,12 @@ import questionary as qu
 import RNS
 from custom_shell import Shell
 
-RNS.loglevel = RNS.LOG_VERBOSE
-
 
 APP_NAME = "lma"
 WHO = qu.text("name").unsafe_ask()
 
 RNS.Reticulum()
+RNS.loglevel = RNS.LOG_VERBOSE
 router = LXMF.LXMRouter(
     storagepath=os.path.join(
         click.get_app_dir(APP_NAME),
