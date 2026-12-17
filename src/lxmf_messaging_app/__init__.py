@@ -8,10 +8,9 @@ import RNS
 from custom_shell import Shell
 
 APP_NAME = "lma"
-RNS_CFG_PATH = qu.path("RNS Config path", only_directories=True).unsafe_ask()
 WHO = qu.text("name").unsafe_ask()
 
-RNS.Reticulum(RNS_CFG_PATH)
+RNS.Reticulum()
 router = LXMF.LXMRouter(
     storagepath=os.path.join(
         click.get_app_dir(APP_NAME),
